@@ -1,207 +1,123 @@
 
-import {
-  FaLinkedinIn,
-  FaYoutube,
-  FaEnvelope,
-  FaPhoneAlt,
-  FaMapMarkerAlt,
-} from "react-icons/fa";
-import { useNavigate } from "react-router-dom";
-// import logo from "../assets/logo.png";
+import React from "react";
+import "./Footer.css";
 
-export default function Footer() {
-    const navigate = useNavigate();
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowUp } from "@fortawesome/free-solid-svg-icons";
+
+const Footer = () => {
   return (
-    <footer className="text-white bg-[#071a5e] border-t border-white/10 ">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-14">
+    <footer className="footer-section" id="Footer">
 
-        {/* TOP */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-10 lg:gap-12">
+      {/* CTA Section */}
 
-          {/* LEFT */}
-       {/* LEFT */}
-<div className="space-y-3">
-  <h2 className="text-5xl font-bold tracking-tight text-cyan-400">
-    Serkayon
-  </h2>
+      <div className="footer-cta">
+
+        <div className="footer-cta-content">
+
+          <div className="footer-eyebrow">
+            START WITH ONE PLANT
+          </div>
+
+          <h1 className="footer-heading">
+            Make your industrial data
+            <br />
+            <span>work harder.</span>
+          </h1>
+
+          <p className="footer-description">
+            Tell us about your plant, equipment or a decision you want
+            to make sooner.
+            <br />
+            We'll help identify a practical first use case.
+          </p>
+
+        </div>
+
+        <div className="footer-circle"></div>
+
+      </div>
 
 
+      {/* Footer Main */}
 
-  <p className="text-gray-300 leading-7 max-w-sm">
-   Smart industrial intelligence platform enabling predictive maintenance, analytics and automation.
-  </p>
-</div>
+      <div className="footer-main">
 
-          {/* ADDRESS */}
-       <div className="space-y-5">
-  <h3 className="font-semibold text-xl">
-    Serkayon Industrial Intelligence  Private Limited
-  </h3>
+        <div className="footer-container">
 
-  <a
-    href="https://maps.app.goo.gl/A56Qu4Nsqa6ZLFj58?g_st=ic"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex gap-3 text-gray-300 hover:text-cyan-300 transition"
-  >
-    <FaMapMarkerAlt className="mt-1 text-red-500 shrink-0" />
+          {/* Brand */}
 
-    <div>
-      <span className="inline-block bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-xs px-2 py-1 rounded-full mb-2">
-     R&D Center
-      </span>
+          <div className="footer-brand">
 
-      <p className="leading-7">
-     
-     10 Thilagar Street, Gandhi Nagar, East Thambaram, Thambaram, Chennai - 600059
-      </p>
-    </div>
-  </a>
+            <img
+              src="/Images/serkayon_logo.jpg"
+              className="footer-logo-image"
+              alt="Serkayon Logo"
+            />
 
-  <a
-    href="https://maps.app.goo.gl/48qVT133HESet8SG6?g_st=ipc"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex gap-3 text-gray-300 hover:text-cyan-300 transition"
-  >
-    <FaMapMarkerAlt className="mt-1 text-red-500 shrink-0" />
+            <p>
+              Industrial intelligence.
+              <br />
+              From sensor to boardroom.
+            </p>
 
-    <div>
-      <span className="inline-block bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-xs px-2 py-1 rounded-full mb-2">
-Corporate Head Office
-      </span>
+          </div>
 
-      <p className="leading-7">
-        18, Thippiran Thotti Street
-        <br />
-        Trichy, Tamil Nadu - 620008
-      </p>
-    </div>
-  </a>
-</div>
-          {/* CONTACT */}
-          <div className="space-y-4">
 
-            <a
-              href="mailto:support@serkayon.com"
-              className="flex items-center gap-3 text-gray-300 hover:text-cyan-300 transition"
-            >
-              <FaEnvelope />
+          {/* Navigation */}
+
+          <div className="footer-nav-column">
+
+            <a href="#PlantNetworkVisual">Home</a>
+            <a href="#ScrollCards">Industries</a>
+            <a href="#About">About</a>
+
+          </div>
+
+
+          {/* Ecosystem */}
+
+          <div className="footer-nav-column">
+
+            <a href="#PlatformPreview">Platform</a>
+            <a href="#TechnologyProof">Partners</a>
+
+          </div>
+
+
+          {/* Contact */}
+
+          <div className="footer-contact">
+
+            <h4>START A CONVERSATION</h4>
+
+            <a href="mailto:support@serkayon.com">
               support@serkayon.com
             </a>
 
-            <a
-             
-              className="flex items-center gap-3 text-gray-300  transition"
-            >
-              <FaPhoneAlt />
-              +91 88702 88649
-            </a>
-
-            <div className="pt-4">
-              <h4 className="font-semibold text-green-400 text-2xl">
-                Products
-              </h4>
-
-              <ul className="mt-3 space-y-2 text-gray-300">
-                <li>Energy Monitoring</li>
-                <li>Bio-Predictive Maintenance</li>
-                <li>Column Integrity Guard</li>
-                <li>Feed Mill Intelligence</li>
-              </ul>
-            </div>
-          </div>
-
-          {/* SOCIAL */}
-          <div className="lg:text-right">
-
-            <h3 className="text-3xl font-bold text-green-400 mb-6">
-              Social Links
-            </h3>
-
-            <div className="flex lg:justify-end gap-4">
-
-              <a
-                href="mailto:support@serkayon.com"
-                className="
-                  w-14 h-14
-                  rounded-full
-                  bg-cyan-500
-                  flex items-center justify-center
-                  text-black
-                  hover:scale-110
-                  transition
-                "
-              >
-                <FaEnvelope size={20} />
-              </a>
-
-              <a
-                href="https://www.linkedin.com/company/serkayon/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="
-                  w-14 h-14
-                  rounded-full
-                  bg-cyan-500
-                  flex items-center justify-center
-                  text-black
-                  hover:scale-110
-                  transition
-                "
-              >
-                <FaLinkedinIn size={20} />
-              </a>
-
-              <a
-              
-                className="
-                  w-14 h-14
-                  rounded-full
-                  bg-cyan-500
-                  flex items-center justify-center
-                  text-black
-                  hover:scale-110
-                  transition
-                "
-              >
-                <FaYoutube size={20} />
-              </a>
-
-            </div>
           </div>
 
         </div>
 
-        {/* Divider */}
-        <div className="border-t border-white/10 mt-12 pt-8">
 
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+        {/* Bottom Footer */}
 
-            <p className="text-gray-400 text-sm">
-              © {new Date().getFullYear()} Serkayon Technologies Pvt Ltd
-            </p>
+        <div className="footer-bottom">
 
-            {/* <div className="flex flex-wrap gap-6 text-sm text-gray-400">
+          <p className="rights">
+  © {new Date().getFullYear()} Serkayon Industrial Intelligence Pvt. Ltd. All Rights Reserved.
+</p>
 
-              <button className="hover:text-cyan-300 transition">
-                Privacy Policy
-              </button>
-
-              <button className="hover:text-cyan-300 transition">
-                Cookie Policy
-              </button>
-
-              <button className="hover:text-cyan-300 transition">
-                Terms of Use
-              </button>
-
-            </div> */}
-          </div>
+          {/* <a href="#top" className="footer-back-top" aria-label="Back to top">
+            Back to Top<FontAwesomeIcon icon={faArrowUp} />
+          </a> */}
 
         </div>
 
       </div>
+
     </footer>
   );
-}
+};
+
+export default Footer;
