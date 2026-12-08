@@ -5,15 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-  "build": "vite build",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "@tailwindcss/cli": "^4.3.2",
-    "framer-motion": "^12.42.2",
-    "lucide-react": "^1.23.0",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^1.88.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-icon": "^1.0.0",

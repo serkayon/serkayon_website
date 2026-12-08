@@ -5,6 +5,7 @@ import CaseStudyDetail from "../src/components/CaseStudy/CaseStudyDetail";
 import NotFound from "./pages/NotFound";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+
 function App() {
   return (
     <BrowserRouter>
